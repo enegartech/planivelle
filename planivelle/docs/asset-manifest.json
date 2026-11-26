@@ -1,0 +1,931 @@
+{
+  "colors": [
+    "black",
+    "white",
+    "blue",
+    "green",
+    "red",
+    "pink",
+    "orange",
+    "yellow",
+    "purple"
+  ],
+  "animals": {
+    "bunny": {
+      "colors": {
+        "purple": {
+          "source": "Lavender Bunny Sticker Collection.png",
+          "poses": 6,
+          "path": "assets/animals/bunny/purple/pose-{n}.webp"
+        },
+        "green": {
+          "source": "Mint Green Bunny Sticker Collection.png",
+          "poses": 6,
+          "path": "assets/animals/bunny/green/pose-{n}.webp"
+        },
+        "blue": {
+          "source": "Pastel Blue Kawaii Bunny Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/bunny/blue/pose-{n}.webp"
+        },
+        "yellow": {
+          "source": "Pastel Yellow Bunny Sticker Collection.png",
+          "poses": 6,
+          "path": "assets/animals/bunny/yellow/pose-{n}.webp"
+        },
+        "orange": {
+          "source": "Peachy Kawaii Bunny Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/bunny/orange/pose-{n}.webp"
+        },
+        "pink": {
+          "source": "Six Pastel Bunny Sticker Poses.png",
+          "poses": 6,
+          "path": "assets/animals/bunny/pink/pose-{n}.webp"
+        },
+        "red": {
+          "source": "Six Cheerful Pastel Bunny Stickers.png",
+          "poses": 6,
+          "path": "assets/animals/bunny/red/pose-{n}.webp"
+        },
+        "black": {
+          "source": "Six Kawaii Black Bunny Stickers.png",
+          "poses": 6,
+          "path": "assets/animals/bunny/black/pose-{n}.webp"
+        },
+        "white": {
+          "source": "Six White Bunny Sticker Poses.png",
+          "poses": 6,
+          "path": "assets/animals/bunny/white/pose-{n}.webp"
+        }
+      },
+      "sourceFolder": "bunny",
+      "missingColors": []
+    },
+    "puppy": {
+      "colors": {
+        "white": {
+          "source": "Adorable White Puppy Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/puppy/white/pose-{n}.webp"
+        },
+        "yellow": {
+          "source": "Golden Puppy Sticker Squad.png",
+          "poses": 6,
+          "path": "assets/animals/puppy/yellow/pose-{n}.webp"
+        },
+        "black": {
+          "source": "Kawaii Black-and-White Puppy Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/puppy/black/pose-{n}.webp"
+        },
+        "pink": {
+          "source": "Kawaii Pink Puppy Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/puppy/pink/pose-{n}.webp"
+        },
+        "red": {
+          "source": "Kawaii Red-and-White Puppy Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/puppy/red/pose-{n}.webp"
+        },
+        "purple": {
+          "source": "Lavender Kawaii Puppy Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/puppy/purple/pose-{n}.webp"
+        },
+        "green": {
+          "source": "Mint Green Kawaii Puppy Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/puppy/green/pose-{n}.webp"
+        },
+        "blue": {
+          "source": "Pastel Blue Kawaii Puppy Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/puppy/blue/pose-{n}.webp"
+        },
+        "orange": {
+          "source": "Six Adorable Orange Puppy Stickers.png",
+          "poses": 6,
+          "path": "assets/animals/puppy/orange/pose-{n}.webp"
+        }
+      },
+      "sourceFolder": "puppy",
+      "missingColors": []
+    },
+    "kitten": {
+      "colors": {
+        "black": {
+          "source": "Kawaii Black Kitten Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/kitten/black/pose-{n}.webp"
+        },
+        "white": {
+          "source": "Kawaii White Kitten Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/kitten/white/pose-{n}.webp"
+        },
+        "yellow": {
+          "source": "Kawaii Yellow Kitten Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/kitten/yellow/pose-{n}.webp"
+        },
+        "green": {
+          "source": "Mint Green Kawaii Kitten Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/kitten/green/pose-{n}.webp"
+        },
+        "orange": {
+          "source": "Orange-and-White Kawaii Kitten Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/kitten/orange/pose-{n}.webp"
+        },
+        "blue": {
+          "source": "Pastel Blue Kittens Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/kitten/blue/pose-{n}.webp"
+        },
+        "red": {
+          "source": "Red-and-White Kawaii Kitten Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/kitten/red/pose-{n}.webp"
+        },
+        "purple": {
+          "source": "Six Kawaii Lavender Kitten Stickers.png",
+          "poses": 6,
+          "path": "assets/animals/kitten/purple/pose-{n}.webp"
+        },
+        "pink": {
+          "source": "Six Kawaii Pink Kitten Stickers.png",
+          "poses": 6,
+          "path": "assets/animals/kitten/pink/pose-{n}.webp"
+        }
+      },
+      "sourceFolder": "kitten",
+      "missingColors": []
+    },
+    "penguin": {
+      "colors": {
+        "black": {
+          "source": "Kawaii Black-and-White Penguin Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/penguin/black/pose-{n}.webp"
+        },
+        "green": {
+          "source": "Mint Green Penguin Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/penguin/green/pose-{n}.webp"
+        },
+        "orange": {
+          "source": "Orange Baby Penguins Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/penguin/orange/pose-{n}.webp"
+        },
+        "blue": {
+          "source": "Pastel Blue Penguin Sticker Collection.png",
+          "poses": 6,
+          "path": "assets/animals/penguin/blue/pose-{n}.webp"
+        },
+        "purple": {
+          "source": "Pastel Lavender Penguin Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/penguin/purple/pose-{n}.webp"
+        },
+        "pink": {
+          "source": "Pastel Pink Penguin Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/penguin/pink/pose-{n}.webp"
+        },
+        "yellow": {
+          "source": "Pastel Yellow Penguin Chick Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/penguin/yellow/pose-{n}.webp"
+        },
+        "red": {
+          "source": "Six Cheerful Red Chibi Penguins.png",
+          "poses": 6,
+          "path": "assets/animals/penguin/red/pose-{n}.webp"
+        },
+        "white": {
+          "source": "Six Fluffy White Penguin Stickers.png",
+          "poses": 6,
+          "path": "assets/animals/penguin/white/pose-{n}.webp"
+        }
+      },
+      "sourceFolder": "penguin",
+      "missingColors": []
+    },
+    "panda": {
+      "colors": {
+        "orange": {
+          "source": "Cute Orange Panda Sticker Grid.png",
+          "poses": 6,
+          "path": "assets/animals/panda/orange/pose-{n}.webp"
+        },
+        "yellow": {
+          "source": "Golden Kawaii Panda Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/panda/yellow/pose-{n}.webp"
+        },
+        "black": {
+          "source": "Kawaii Baby Panda Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/panda/black/pose-{n}.webp"
+        },
+        "pink": {
+          "source": "Kawaii Pink Panda Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/panda/pink/pose-{n}.webp"
+        },
+        "red": {
+          "source": "Kawaii Red Panda Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/panda/red/pose-{n}.webp"
+        },
+        "purple": {
+          "source": "Lavender Panda Kawaii Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/panda/purple/pose-{n}.webp"
+        },
+        "green": {
+          "source": "Minty Panda Cub Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/panda/green/pose-{n}.webp"
+        },
+        "blue": {
+          "source": "Pastel Blue Panda Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/panda/blue/pose-{n}.webp"
+        },
+        "white": {
+          "source": "Kawaii Baby Panda Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/panda/white/pose-{n}.webp"
+        }
+      },
+      "sourceFolder": "panda",
+      "missingColors": []
+    },
+    "fox": {
+      "colors": {
+        "red": {
+          "source": "Chibi Red Fox Sticker Collection.png",
+          "poses": 6,
+          "path": "assets/animals/fox/red/pose-{n}.webp"
+        },
+        "yellow": {
+          "source": "Golden Kawaii Foxes Collection.png",
+          "poses": 6,
+          "path": "assets/animals/fox/yellow/pose-{n}.webp"
+        },
+        "purple": {
+          "source": "Kawaii Lavender Fox Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/fox/purple/pose-{n}.webp"
+        },
+        "pink": {
+          "source": "Kawaii Pink Fox Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/fox/pink/pose-{n}.webp"
+        },
+        "green": {
+          "source": "Mint Green Kawaii Fox Family.png",
+          "poses": 6,
+          "path": "assets/animals/fox/green/pose-{n}.webp"
+        },
+        "blue": {
+          "source": "Pastel Blue Chibi Fox Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/fox/blue/pose-{n}.webp"
+        },
+        "orange": {
+          "source": "Six Kawaii Orange Fox Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/fox/orange/pose-{n}.webp"
+        },
+        "white": {
+          "source": "Snowy White Kawaii Fox Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/fox/white/pose-{n}.webp"
+        },
+        "black": {
+          "source": "Six Kawaii Fox Pup Sticker Poses.png",
+          "poses": 6,
+          "path": "assets/animals/fox/black/pose-{n}.webp"
+        }
+      },
+      "sourceFolder": "fox",
+      "missingColors": []
+    },
+    "parrot": {
+      "colors": {
+        "yellow": {
+          "source": "Golden Baby Bird Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/parrot/yellow/pose-{n}.webp"
+        },
+        "green": {
+          "source": "Green Baby Parrot Sticker Collection.png",
+          "poses": 6,
+          "path": "assets/animals/parrot/green/pose-{n}.webp"
+        },
+        "black": {
+          "source": "Kawaii Monochrome Baby Bird Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/parrot/black/pose-{n}.webp"
+        },
+        "pink": {
+          "source": "Kawaii Pink Parrot Pose Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/parrot/pink/pose-{n}.webp"
+        },
+        "blue": {
+          "source": "Pastel Blue Kawaii Bird Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/parrot/blue/pose-{n}.webp"
+        },
+        "white": {
+          "source": "Six Cheerful Chibi White Parrots.png",
+          "poses": 6,
+          "path": "assets/animals/parrot/white/pose-{n}.webp"
+        },
+        "orange": {
+          "source": "Six Cheerful Orange Baby Parrots.png",
+          "poses": 6,
+          "path": "assets/animals/parrot/orange/pose-{n}.webp"
+        },
+        "purple": {
+          "source": "Six Purple Chibi Birds Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/parrot/purple/pose-{n}.webp"
+        },
+        "red": {
+          "source": "Six Scarlet Kawaii Parrots.png",
+          "poses": 6,
+          "path": "assets/animals/parrot/red/pose-{n}.webp"
+        }
+      },
+      "sourceFolder": "parrot",
+      "missingColors": []
+    },
+    "chameleon": {
+      "colors": {
+        "green": {
+          "source": "Adorable Green Chameleon Sticker Collection.png",
+          "poses": 6,
+          "path": "assets/animals/chameleon/green/pose-{n}.webp"
+        },
+        "pink": {
+          "source": "Kawaii Pink Chameleon Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/chameleon/pink/pose-{n}.webp"
+        },
+        "purple": {
+          "source": "Lavender Chameleon Friends Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/chameleon/purple/pose-{n}.webp"
+        },
+        "blue": {
+          "source": "Pastel Blue Chameleon Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/chameleon/blue/pose-{n}.webp"
+        },
+        "white": {
+          "source": "Pearl White Chameleon Sticker Parade.png",
+          "poses": 6,
+          "path": "assets/animals/chameleon/white/pose-{n}.webp"
+        },
+        "yellow": {
+          "source": "Six Cheerful Golden Chameleons.png",
+          "poses": 6,
+          "path": "assets/animals/chameleon/yellow/pose-{n}.webp"
+        },
+        "orange": {
+          "source": "Six Glossy Orange Chameleon Stickers.png",
+          "poses": 6,
+          "path": "assets/animals/chameleon/orange/pose-{n}.webp"
+        },
+        "black": {
+          "source": "Six Kawaii Black Chameleon Stickers.png",
+          "poses": 6,
+          "path": "assets/animals/chameleon/black/pose-{n}.webp"
+        },
+        "red": {
+          "source": "Vibrant Red Chameleon Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/chameleon/red/pose-{n}.webp"
+        }
+      },
+      "sourceFolder": "chameleon",
+      "missingColors": []
+    },
+    "dragon": {
+      "colors": {
+        "black": {
+          "source": "Cute Black and Purple Dragon Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/dragon/black/pose-{n}.webp"
+        },
+        "yellow": {
+          "source": "Golden Baby Dragon Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/dragon/yellow/pose-{n}.webp"
+        },
+        "pink": {
+          "source": "Kawaii Pink Dragon Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/dragon/pink/pose-{n}.webp"
+        },
+        "purple": {
+          "source": "Lavender Baby Dragon Sticker Collection.png",
+          "poses": 6,
+          "path": "assets/animals/dragon/purple/pose-{n}.webp"
+        },
+        "green": {
+          "source": "Mint Green Baby Dragon Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/dragon/green/pose-{n}.webp"
+        },
+        "orange": {
+          "source": "Orange-Gold Baby Dragon Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/dragon/orange/pose-{n}.webp"
+        },
+        "blue": {
+          "source": "Pastel Baby Dragon Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/dragon/blue/pose-{n}.webp"
+        },
+        "red": {
+          "source": "Ruby Red Chibi Dragon Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/dragon/red/pose-{n}.webp"
+        },
+        "white": {
+          "source": "Six Adorable Lavender-Spined Baby Dragons.png",
+          "poses": 6,
+          "path": "assets/animals/dragon/white/pose-{n}.webp"
+        }
+      },
+      "sourceFolder": "dragon",
+      "missingColors": []
+    },
+    "turtle": {
+      "colors": {
+        "black": {
+          "source": "Kawaii Black Turtle Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/turtle/black/pose-{n}.webp"
+        },
+        "pink": {
+          "source": "Kawaii Pink Turtle Sticker Collection.png",
+          "poses": 6,
+          "path": "assets/animals/turtle/pink/pose-{n}.webp"
+        },
+        "purple": {
+          "source": "Lavender Kawaii Turtle Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/turtle/purple/pose-{n}.webp"
+        },
+        "blue": {
+          "source": "Pastel Blue Baby Turtle Sticker Collage.png",
+          "poses": 6,
+          "path": "assets/animals/turtle/blue/pose-{n}.webp"
+        },
+        "green": {
+          "source": "Pastel Green Kawaii Turtle Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/turtle/green/pose-{n}.webp"
+        },
+        "white": {
+          "source": "Pearl-White Kawaii Turtle Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/turtle/white/pose-{n}.webp"
+        },
+        "orange": {
+          "source": "Six Cheerful Orange Heart-Shell Turtles.png",
+          "poses": 6,
+          "path": "assets/animals/turtle/orange/pose-{n}.webp"
+        },
+        "red": {
+          "source": "Six Glossy Heart-Shell Turtle Stickers.png",
+          "poses": 6,
+          "path": "assets/animals/turtle/red/pose-{n}.webp"
+        },
+        "yellow": {
+          "source": "Six Sunny Heart-Shell Turtle Stickers.png",
+          "poses": 6,
+          "path": "assets/animals/turtle/yellow/pose-{n}.webp"
+        }
+      },
+      "sourceFolder": "turtle",
+      "missingColors": []
+    },
+    "hamster": {
+      "colors": {
+        "white": {
+          "source": "Fluffy White Hamster Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/hamster/white/pose-{n}.webp"
+        },
+        "pink": {
+          "source": "Six Cute Hamster Sticker Poses.png",
+          "poses": 6,
+          "path": "assets/animals/hamster/pink/pose-{n}.webp"
+        },
+        "red": {
+          "source": "Kawaii Red Hamster Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/hamster/red/pose-{n}.webp"
+        },
+        "green": {
+          "source": "Mint Green Kawaii Hamster Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/hamster/green/pose-{n}.webp"
+        },
+        "blue": {
+          "source": "Pastel Blue Hamster Sticker Collection.png",
+          "poses": 6,
+          "path": "assets/animals/hamster/blue/pose-{n}.webp"
+        },
+        "purple": {
+          "source": "Pastel Lavender Hamster Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/hamster/purple/pose-{n}.webp"
+        },
+        "orange": {
+          "source": "Pastel Orange Hamster Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/hamster/orange/pose-{n}.webp"
+        },
+        "yellow": {
+          "source": "Six Cheerful Kawaii Hamster Stickers.png",
+          "poses": 6,
+          "path": "assets/animals/hamster/yellow/pose-{n}.webp"
+        },
+        "black": {
+          "source": "Kawaii Hamster Pose Collection.png",
+          "poses": 6,
+          "path": "assets/animals/hamster/black/pose-{n}.webp"
+        }
+      },
+      "sourceFolder": "hamster",
+      "missingColors": []
+    },
+    "bear": {
+      "colors": {
+        "white": {
+          "source": "Fluffy White Teddy Bear Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/bear/white/pose-{n}.webp"
+        },
+        "black": {
+          "source": "Kawaii Black Teddy Bear Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/bear/black/pose-{n}.webp"
+        },
+        "pink": {
+          "source": "Kawaii Pink Teddy Bear Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/bear/pink/pose-{n}.webp"
+        },
+        "purple": {
+          "source": "Lavender Kawaii Teddy Bear Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/bear/purple/pose-{n}.webp"
+        },
+        "green": {
+          "source": "Mint Green Teddy Bear Collection.png",
+          "poses": 6,
+          "path": "assets/animals/bear/green/pose-{n}.webp"
+        },
+        "orange": {
+          "source": "Pastel Orange Teddy Bear Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/bear/orange/pose-{n}.webp"
+        },
+        "yellow": {
+          "source": "Pastel Yellow Teddy Bear Sticker Set.png",
+          "poses": 6,
+          "path": "assets/animals/bear/yellow/pose-{n}.webp"
+        },
+        "red": {
+          "source": "Ruby Red Kawaii Teddy Bear Sticker Sheet.png",
+          "poses": 6,
+          "path": "assets/animals/bear/red/pose-{n}.webp"
+        },
+        "blue": {
+          "source": "Six Pastel Blue Chibi Teddy Bears.png",
+          "poses": 6,
+          "path": "assets/animals/bear/blue/pose-{n}.webp"
+        }
+      },
+      "sourceFolder": "teddy bear",
+      "missingColors": []
+    }
+  },
+  "logos": {
+    "black": {
+      "source": "Glossy Black Paw Print Journal Icon.png",
+      "path": "assets/brand/logo-black.webp"
+    },
+    "white": {
+      "source": "Glossy Paw Print Spiral Notebook.png",
+      "path": "assets/brand/logo-white.webp"
+    },
+    "blue": {
+      "source": "Glossy Paw Print Planner Icon.png",
+      "path": "assets/brand/logo-blue.webp"
+    },
+    "green": {
+      "source": "Glossy Green Paw Planner Badge.png",
+      "path": "assets/brand/logo-green.webp"
+    },
+    "red": {
+      "source": "Glossy Red Paw-Print Notebook.png",
+      "path": "assets/brand/logo-red.webp"
+    },
+    "pink": {
+      "source": "Glossy Pink Paw Print Diary Icon.png",
+      "path": "assets/brand/logo-pink.webp"
+    },
+    "orange": {
+      "source": "Glossy Orange Paw Notebook Icon.png",
+      "path": "assets/brand/logo-orange.webp"
+    },
+    "yellow": {
+      "source": "Glossy Golden Paw-Check Notebook.png",
+      "path": "assets/brand/logo-yellow.webp"
+    },
+    "purple": {
+      "source": "Glossy Lavender Paw-Print Notebook.png",
+      "path": "assets/brand/logo-purple.webp"
+    },
+    "fallback": "assets/brand/planivelle-logo-512.png"
+  },
+  "icons": {
+    "black": {
+      "source": "Luxury Black-and-Gold Icon Sticker Sheet.png",
+      "roles": [
+        "tulip",
+        "calendar",
+        "envelope",
+        "moon",
+        "sun",
+        "heart",
+        "hourglass",
+        "checklist",
+        "coffee",
+        "books",
+        "laptop",
+        "camera",
+        "chart",
+        "bell",
+        "folder",
+        "pencil",
+        "notepad",
+        "plant",
+        "target",
+        "gift"
+      ]
+    },
+    "white": {
+      "source": "Glossy White, Gold & Green Icon Set.png",
+      "roles": [
+        "tulip",
+        "calendar",
+        "envelope",
+        "moon",
+        "sun",
+        "heart",
+        "hourglass",
+        "checklist",
+        "coffee",
+        "books",
+        "laptop",
+        "camera",
+        "chart",
+        "bell",
+        "folder",
+        "pencil",
+        "notepad",
+        "plant",
+        "target",
+        "gift"
+      ]
+    },
+    "blue": {
+      "source": "Pastel Blue Kawaii Icon Grid.png",
+      "roles": [
+        "tulip",
+        "calendar",
+        "envelope",
+        "moon",
+        "sun",
+        "heart",
+        "hourglass",
+        "checklist",
+        "coffee",
+        "books",
+        "laptop",
+        "camera",
+        "chart",
+        "bell",
+        "folder",
+        "pencil",
+        "notepad",
+        "plant",
+        "target",
+        "gift"
+      ]
+    },
+    "green": {
+      "source": "Pastel Green Kawaii Icon Sticker Sheet.png",
+      "roles": [
+        "tulip",
+        "calendar",
+        "envelope",
+        "moon",
+        "sun",
+        "heart",
+        "hourglass",
+        "checklist",
+        "coffee",
+        "books",
+        "laptop",
+        "camera",
+        "chart",
+        "bell",
+        "folder",
+        "pencil",
+        "notepad",
+        "plant",
+        "target",
+        "gift"
+      ]
+    },
+    "red": {
+      "source": "Glossy Red and Gold Love Icon Sticker Sheet.png",
+      "roles": [
+        "tulip",
+        "calendar",
+        "envelope",
+        "moon",
+        "sun",
+        "heart",
+        "hourglass",
+        "checklist",
+        "coffee",
+        "books",
+        "laptop",
+        "camera",
+        "chart",
+        "bell",
+        "folder",
+        "pencil",
+        "notepad",
+        "plant",
+        "target",
+        "gift"
+      ]
+    },
+    "pink": {
+      "source": "Glossy Pink Kawaii Icon Collection.png",
+      "roles": [
+        "tulip",
+        "calendar",
+        "envelope",
+        "moon",
+        "sun",
+        "heart",
+        "hourglass",
+        "checklist",
+        "coffee",
+        "books",
+        "laptop",
+        "camera",
+        "chart",
+        "bell",
+        "folder",
+        "pencil",
+        "notepad",
+        "plant",
+        "target",
+        "gift"
+      ]
+    },
+    "orange": {
+      "source": "Glossy Peach Kawaii Icon Sticker Sheet.png",
+      "roles": [
+        "tulip",
+        "calendar",
+        "envelope",
+        "moon",
+        "sun",
+        "heart",
+        "hourglass",
+        "checklist",
+        "coffee",
+        "books",
+        "laptop",
+        "camera",
+        "chart",
+        "bell",
+        "folder",
+        "pencil",
+        "notepad",
+        "plant",
+        "target",
+        "gift"
+      ]
+    },
+    "yellow": {
+      "source": "Buttery Yellow Kawaii Icon Collection.png",
+      "roles": [
+        "tulip",
+        "calendar",
+        "envelope",
+        "moon",
+        "sun",
+        "heart",
+        "hourglass",
+        "checklist",
+        "coffee",
+        "books",
+        "laptop",
+        "camera",
+        "chart",
+        "bell",
+        "folder",
+        "pencil",
+        "notepad",
+        "plant",
+        "target",
+        "gift"
+      ]
+    },
+    "purple": {
+      "source": "Lavender Kawaii Sticker Icon Collection.png",
+      "roles": [
+        "tulip",
+        "calendar",
+        "envelope",
+        "moon",
+        "sun",
+        "heart",
+        "hourglass",
+        "checklist",
+        "coffee",
+        "books",
+        "laptop",
+        "camera",
+        "chart",
+        "bell",
+        "folder",
+        "pencil",
+        "notepad",
+        "plant",
+        "target",
+        "gift"
+      ]
+    }
+  },
+  "iconRoles": [
+    "tulip",
+    "calendar",
+    "envelope",
+    "moon",
+    "sun",
+    "heart",
+    "hourglass",
+    "checklist",
+    "coffee",
+    "books",
+    "laptop",
+    "camera",
+    "chart",
+    "bell",
+    "folder",
+    "pencil",
+    "notepad",
+    "plant",
+    "target",
+    "gift"
+  ],
+  "issues": [
+    "Duplicate panda/black: kept Kawaii Baby Panda Sticker Sheet.png, skipped Kawaii Baby Panda Sticker Sheet\u00a0.png. The same classic sheet is also used for white.",
+    "Dragon white uses Six Adorable Lavender-Spined Baby Dragons (white body, lavender spines)."
+  ],
+  "ambiguous": [
+    "Bunny: Six Pastel Bunny Sticker Poses is pink. Six Cheerful Pastel Bunny Stickers is coral and is filed as red.",
+    "Fox sheet Six Kawaii Fox Pup Sticker Poses is the black-and-white fox pack.",
+    "Dragon Cute Black and Purple is filed as black. Pastel Baby Dragon is blue. Six Adorable Lavender-Spined is the white-bodied pack."
+    "Hamster sheets without a color in the name: Kawaii Hamster Pose Collection is black, Six Cheerful Kawaii Hamster Stickers is yellow, Six Cute Hamster Sticker Poses is pink.",
+    "Panda Kawaii Baby Panda Sticker Sheet is the classic black-and-white panda and is used for both black and white.",
+    "Turtle Six Glossy Heart-Shell Turtle Stickers does not name a color and is filed as red. Six Sunny Heart-Shell Turtle Stickers is yellow.",
+    "Icon sheets are 4 by 5 grids. Roles follow that reading order and were checked on the pink and yellow sheets.",
+    "There is no white, blue, or yellow logo with a light cover other than the white spiral notebook. Black, white, and yellow covers were checked against light and dark surfaces.",
+    "No separate wordmark file is used in the app. The approved mark is the paw notebook emblem.",
+    "Legacy poses at assets/animals/<id>/pose-N.webp stay in place and are the fallback when a color variant is missing."
+  ]
+}

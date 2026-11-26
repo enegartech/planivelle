@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Planivelle: A little joy in every plan. A cozy planner for tasks, with a companion you choose.">
+<title>Planivelle</title>
+<script>
+(function(){
+  var mode=null,color='pink',allowed={black:1,white:1,blue:1,green:1,red:1,pink:1,orange:1,yellow:1,purple:1};
+  try{
+    var raw=localStorage.getItem('cozypals.appearance');
+    if(raw){
+      var a=JSON.parse(raw);
+      if(a&&(a.mode==='light'||a.mode==='dark'||a.mode==='system')) mode=a.mode;
+      if(a&&allowed[a.color]) color=a.color;
+    }
+  }catch(e){}
+  if(!mode){
+    var t=null;
+    try{t=localStorage.getItem('cozypals.theme');}catch(e){}
+    mode=(t==='light'||t==='dark')?t:'system';
+  }
+  var dark=mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);
+  var root=document.documentElement;
+  root.dataset.mode=mode;
+  root.dataset.theme=dark?'dark':'light';
+  root.dataset.color=color;
+})();
+</script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><img class="brand-logo" data-logo src="assets/brand/planivelle-logo-512.png" width="52" height="52" alt="" decoding="async"><span class="brand-name" data-i18n="brand.name">Planivelle</span></div>
+    <nav class="nav" aria-label="Main">
+      <button class="nav-btn" data-view="home"><img class="nav-art" data-icon="tulip" alt="" width="22" height="22" decoding="async"><span data-i18n="nav.home">Home</span></button>
+      <button class="nav-btn" data-view="planner"><img class="nav-art" data-icon="calendar" alt="" width="22" height="22" decoding="async"><span data-i18n="nav.planner">Planner</span></button>
+      <button class="nav-btn" data-view="settings"><img class="nav-art" data-icon="checklist" alt="" width="22" height="22" decoding="async"><span data-i18n="nav.settings">Settings</span></button>
+      <button class="nav-btn" data-view="about"><img class="nav-art" data-icon="envelope" alt="" width="22" height="22" decoding="async"><span data-i18n="nav.about">About</span></button>
+    </nav>
+    <div class="side-foot">
+      <div class="profile"><span class="pet pet-xs" data-pose="wave"></span><div><b data-i18n="shell.yourPlanner">Your planner</b><small data-i18n="shell.saved">Saved on this device</small></div></div>
+    </div>
+  </aside>
+  <div class="content">
+    <div class="m-brand"><img class="brand-logo" data-logo src="assets/brand/planivelle-logo-512.png" width="44" height="44" alt="" decoding="async"><span class="brand-name" data-i18n="brand.name">Planivelle</span></div>
+    <main id="main"></main>
+  </div>
+</div>
+
+<nav class="bottom-nav" aria-label="Main mobile">
+  <button data-view="home"><img class="nav-art" data-icon="tulip" alt="" width="24" height="24" decoding="async"><span class="lb" data-i18n="nav.home">Home</span></button>
+  <button data-view="planner"><img class="nav-art" data-icon="calendar" alt="" width="24" height="24" decoding="async"><span class="lb" data-i18n="nav.planner">Planner</span></button>
+  <button data-view="about"><img class="nav-art" data-icon="envelope" alt="" width="24" height="24" decoding="async"><span class="lb" data-i18n="nav.about">About</span></button>
+  <button data-view="settings"><img class="nav-art" data-icon="checklist" alt="" width="24" height="24" decoding="async"><span class="lb" data-i18n="nav.settings">Settings</span></button>
+</nav>
+
+<dialog id="taskDlg" aria-labelledby="dlgTitle">
+  <form id="taskForm" autocomplete="off">
+    <h2 id="dlgTitle" data-i18n="dialog.newTask">New task</h2>
+    <input type="hidden" name="tid">
+    <label><span data-i18n="dialog.title">Title</span><input name="title" required maxlength="80" data-i18n-attr="placeholder:dialog.titlePlaceholder" placeholder="e.g. Finish chapter 4"></label>
+    <label><span data-i18n="dialog.description">Description</span><textarea name="desc" rows="2" maxlength="300" data-i18n-attr="placeholder:dialog.descriptionPlaceholder" placeholder="Optional details"></textarea></label>
+    <div class="row">
+      <label><span data-i18n="dialog.date">Date</span><input type="date" name="date" required></label>
+      <label><span data-i18n="dialog.time">Time</span><input type="time" name="time"></label>
+    </div>
+    <div class="row">
+      <label><span data-i18n="dialog.category">Category</span><select name="cat"></select></label>
+      <label><span data-i18n="dialog.priority">Priority</span><select name="pri">
+        <option value="low" data-i18n="dialog.low">Low</option><option value="medium" selected data-i18n="dialog.medium">Medium</option><option value="high" data-i18n="dialog.high">High</option>
+      </select></label>
+    </div>
+    <div class="dlg-actions">
+      <button type="button" class="btn ghost" id="delBtn" hidden data-i18n="dialog.delete">Delete</button>
+      <button type="button" class="btn ghost" id="cancelBtn" data-i18n="dialog.cancel">Cancel</button>
+      <button type="submit" class="btn" data-i18n="dialog.save">Save ✿</button>
+    </div>
+  </form>
+</dialog>
+
+<input type="file" id="importFile" accept="application/json,.json" hidden>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/locales/en.js"></script>
+<script src="js/assets.js"></script>
+<script src="js/appearance.js"></script>
+<script src="js/characters.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

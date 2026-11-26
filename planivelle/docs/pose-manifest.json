@@ -1,0 +1,265 @@
+{
+ "bunny": {
+  "poses": {
+   "idle": [
+    1
+   ],
+   "wave": [
+    2
+   ],
+   "cheer": [
+    5
+   ],
+   "jump": [
+    6
+   ],
+   "rest": [
+    3
+   ],
+   "shy": [
+    4
+   ]
+  }
+ },
+ "puppy": {
+  "poses": {
+   "idle": [
+    1
+   ],
+   "playful": [
+    2
+   ],
+   "rest": [
+    3
+   ],
+   "shy": [
+    4
+   ],
+   "wave": [
+    5
+   ],
+   "jump": [
+    6
+   ]
+  }
+ },
+ "kitten": {
+  "poses": {
+   "idle": [
+    1
+   ],
+   "wave": [
+    2,
+    4
+   ],
+   "rest": [
+    3
+   ],
+   "shy": [
+    5
+   ],
+   "cheer": [
+    6
+   ]
+  }
+ },
+ "penguin": {
+  "poses": {
+   "idle": [
+    1
+   ],
+   "wave": [
+    2
+   ],
+   "playful": [
+    3
+   ],
+   "rest": [
+    4
+   ],
+   "shy": [
+    5
+   ],
+   "cheer": [
+    6
+   ]
+  }
+ },
+ "panda": {
+  "poses": {
+   "idle": [
+    1
+   ],
+   "wave": [
+    2
+   ],
+   "rest": [
+    3
+   ],
+   "shy": [
+    4
+   ],
+   "jump": [
+    5
+   ],
+   "cheer": [
+    6
+   ]
+  }
+ },
+ "fox": {
+  "poses": {
+   "idle": [
+    1
+   ],
+   "playful": [
+    2
+   ],
+   "rest": [
+    3
+   ],
+   "wave": [
+    4
+   ],
+   "shy": [
+    5
+   ],
+   "cheer": [
+    6
+   ]
+  }
+ },
+ "parrot": {
+  "poses": {
+   "idle": [
+    1
+   ],
+   "cheer": [
+    2
+   ],
+   "playful": [
+    3
+   ],
+   "rest": [
+    4
+   ],
+   "wave": [
+    5
+   ],
+   "jump": [
+    6
+   ],
+   "shy": [
+    1
+   ]
+  }
+ },
+ "chameleon": {
+  "poses": {
+   "idle": [
+    1
+   ],
+   "playful": [
+    2
+   ],
+   "rest": [
+    3
+   ],
+   "wave": [
+    4
+   ],
+   "content": [
+    5
+   ],
+   "cheer": [
+    6
+   ]
+  }
+ },
+ "dragon": {
+  "poses": {
+   "idle": [
+    1
+   ],
+   "jump": [
+    2,
+    6
+   ],
+   "rest": [
+    3
+   ],
+   "wave": [
+    4
+   ],
+   "cheer": [
+    5
+   ],
+   "shy": [
+    1
+   ]
+  }
+ },
+ "turtle": {
+  "poses": {
+   "idle": [
+    1
+   ],
+   "playful": [
+    2
+   ],
+   "rest": [
+    3
+   ],
+   "wave": [
+    4
+   ],
+   "shy": [
+    5
+   ],
+   "cheer": [
+    6
+   ]
+  }
+ },
+ "hamster": {
+  "poses": {
+   "idle": [
+    1
+   ],
+   "playful": [
+    2
+   ],
+   "rest": [
+    4
+   ],
+   "shy": [
+    5
+   ],
+   "cheer": [
+    6
+   ]
+  }
+ },
+ "bear": {
+  "poses": {
+   "idle": [
+    1
+   ],
+   "wave": [
+    2
+   ],
+   "rest": [
+    3
+   ],
+   "cheer": [
+    4
+   ],
+   "shy": [
+    5
+   ],
+   "jump": [
+    6
+   ]
+  }
+ }
+}
