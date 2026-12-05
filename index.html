@@ -26,19 +26,26 @@
   root.dataset.mode=mode;
   root.dataset.theme=dark?'dark':'light';
   root.dataset.color=color;
+  var lang=null;
+  try{lang=localStorage.getItem('cozypals.lang');}catch(e){}
+  var known={en:1,fa:1,ko:1,'zh-CN':1,ja:1,ar:1,es:1,tr:1,ru:1,hi:1,it:1,de:1};
+  if(lang&&known[lang]){
+    root.lang=lang;
+    root.dir=(lang==='fa'||lang==='ar')?'rtl':'ltr';
+  }
 })();
 </script>
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=ui7">
 </head>
 <body>
 <div class="app">
   <aside class="sidebar">
     <div class="brand"><img class="brand-logo" data-logo src="assets/brand/planivelle-logo-512.png" width="52" height="52" alt="" decoding="async"><span class="brand-name" data-i18n="brand.name">Planivelle</span></div>
-    <nav class="nav" aria-label="Main">
-      <button class="nav-btn" data-view="home"><img class="nav-art" data-icon="tulip" alt="" width="22" height="22" decoding="async"><span data-i18n="nav.home">Home</span></button>
-      <button class="nav-btn" data-view="planner"><img class="nav-art" data-icon="calendar" alt="" width="22" height="22" decoding="async"><span data-i18n="nav.planner">Planner</span></button>
-      <button class="nav-btn" data-view="settings"><img class="nav-art" data-icon="checklist" alt="" width="22" height="22" decoding="async"><span data-i18n="nav.settings">Settings</span></button>
-      <button class="nav-btn" data-view="about"><img class="nav-art" data-icon="envelope" alt="" width="22" height="22" decoding="async"><span data-i18n="nav.about">About</span></button>
+    <nav class="nav" data-i18n-attr="aria-label:nav.main" aria-label="Main">
+      <button class="nav-btn" data-view="home"><span class="nav-ic" aria-hidden="true"><svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4l8 8"/><path d="M7 11v8h10v-8"/></svg><img class="nav-art" data-icon="tulip" src="assets/icons/pink/tulip.webp" alt="" width="22" height="22" decoding="async"></span><span data-i18n="nav.home">Home</span></button>
+      <button class="nav-btn" data-view="planner"><span class="nav-ic" aria-hidden="true"><svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 4v4M16 4v4M4 11h16"/></svg><img class="nav-art" data-icon="calendar" src="assets/icons/pink/calendar.webp" alt="" width="22" height="22" decoding="async"></span><span data-i18n="nav.planner">Planner</span></button>
+      <button class="nav-btn" data-view="settings"><span class="nav-ic" aria-hidden="true"><svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M3 19h18"/></svg><img class="nav-art" data-icon="laptop" src="assets/icons/pink/laptop.webp" alt="" width="22" height="22" decoding="async"></span><span data-i18n="nav.settings">Settings</span></button>
+      <button class="nav-btn" data-view="about"><span class="nav-ic" aria-hidden="true"><svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H8l-3 2.5V8a1 1 0 0 1 1-1z"/></svg><img class="nav-art" data-icon="envelope" src="assets/icons/pink/envelope.webp" alt="" width="22" height="22" decoding="async"></span><span data-i18n="nav.about">About</span></button>
     </nav>
     <div class="side-foot">
       <div class="profile"><span class="pet pet-xs" data-pose="wave"></span><div><b data-i18n="shell.yourPlanner">Your planner</b><small data-i18n="shell.saved">Saved on this device</small></div></div>
@@ -47,14 +54,15 @@
   <div class="content">
     <div class="m-brand"><img class="brand-logo" data-logo src="assets/brand/planivelle-logo-512.png" width="44" height="44" alt="" decoding="async"><span class="brand-name" data-i18n="brand.name">Planivelle</span></div>
     <main id="main"></main>
+    <footer class="site-foot">&copy; 2026 enegartech</footer>
   </div>
 </div>
 
-<nav class="bottom-nav" aria-label="Main mobile">
-  <button data-view="home"><img class="nav-art" data-icon="tulip" alt="" width="24" height="24" decoding="async"><span class="lb" data-i18n="nav.home">Home</span></button>
-  <button data-view="planner"><img class="nav-art" data-icon="calendar" alt="" width="24" height="24" decoding="async"><span class="lb" data-i18n="nav.planner">Planner</span></button>
-  <button data-view="about"><img class="nav-art" data-icon="envelope" alt="" width="24" height="24" decoding="async"><span class="lb" data-i18n="nav.about">About</span></button>
-  <button data-view="settings"><img class="nav-art" data-icon="checklist" alt="" width="24" height="24" decoding="async"><span class="lb" data-i18n="nav.settings">Settings</span></button>
+<nav class="bottom-nav" data-i18n-attr="aria-label:nav.mainMobile" aria-label="Main">
+  <button data-view="home"><span class="nav-ic" aria-hidden="true"><svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4l8 8"/><path d="M7 11v8h10v-8"/></svg><img class="nav-art" data-icon="tulip" src="assets/icons/pink/tulip.webp" alt="" width="24" height="24" decoding="async"></span><span class="lb" data-i18n="nav.home">Home</span></button>
+  <button data-view="planner"><span class="nav-ic" aria-hidden="true"><svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 4v4M16 4v4M4 11h16"/></svg><img class="nav-art" data-icon="calendar" src="assets/icons/pink/calendar.webp" alt="" width="24" height="24" decoding="async"></span><span class="lb" data-i18n="nav.planner">Planner</span></button>
+  <button data-view="about"><span class="nav-ic" aria-hidden="true"><svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H8l-3 2.5V8a1 1 0 0 1 1-1z"/></svg><img class="nav-art" data-icon="envelope" src="assets/icons/pink/envelope.webp" alt="" width="24" height="24" decoding="async"></span><span class="lb" data-i18n="nav.about">About</span></button>
+  <button data-view="settings"><span class="nav-ic" aria-hidden="true"><svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M3 19h18"/></svg><img class="nav-art" data-icon="laptop" src="assets/icons/pink/laptop.webp" alt="" width="24" height="24" decoding="async"></span><span class="lb" data-i18n="nav.settings">Settings</span></button>
 </nav>
 
 <dialog id="taskDlg" aria-labelledby="dlgTitle">
@@ -76,7 +84,7 @@
     <div class="dlg-actions">
       <button type="button" class="btn ghost" id="delBtn" hidden data-i18n="dialog.delete">Delete</button>
       <button type="button" class="btn ghost" id="cancelBtn" data-i18n="dialog.cancel">Cancel</button>
-      <button type="submit" class="btn" data-i18n="dialog.save">Save ✿</button>
+      <button type="submit" class="btn" data-i18n="dialog.save">Save</button>
     </div>
   </form>
 </dialog>
@@ -84,11 +92,22 @@
 <input type="file" id="importFile" accept="application/json,.json" hidden>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="js/i18n.js"></script>
-<script src="js/locales/en.js"></script>
-<script src="js/assets.js"></script>
-<script src="js/appearance.js"></script>
-<script src="js/characters.js"></script>
-<script src="js/app.js"></script>
+<script src="js/i18n.js?v=phase1"></script>
+<script src="js/locales/en.js?v=phase1c"></script>
+<script src="js/locales/fa.js?v=phase1c"></script>
+<script src="js/locales/ko.js?v=phase1c"></script>
+<script src="js/locales/zh-CN.js?v=phase1c"></script>
+<script src="js/locales/ja.js?v=phase1c"></script>
+<script src="js/locales/ar.js?v=phase1c"></script>
+<script src="js/locales/es.js?v=phase1c"></script>
+<script src="js/locales/tr.js?v=phase1c"></script>
+<script src="js/locales/ru.js?v=phase1c"></script>
+<script src="js/locales/hi.js?v=phase1c"></script>
+<script src="js/locales/it.js?v=phase1c"></script>
+<script src="js/locales/de.js?v=phase1c"></script>
+<script src="js/assets.js?v=phase1"></script>
+<script src="js/appearance.js?v=phase1"></script>
+<script src="js/characters.js?v=phase1"></script>
+<script src="js/app.js?v=ui7"></script>
 </body>
 </html>
